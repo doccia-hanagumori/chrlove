@@ -863,4 +863,26 @@ BloodMoon : (2D6+2&gt;=6) → 12[6,6]+2 → 14 → スペシャル(【余裕】+
 <span class="gm"><b>黄金の魔女</b>：あと<abbr>追加行動<span class="remark">背徳が壊れると魔女は追加行動を得る。</span></abbr>もします。</span><br>
 </p></div>
 </body>
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+    // 画面幅が1001px以上のときだけ動作させる場合
+    document.querySelectorAll('abbr').forEach(abbr => {
+        abbr.addEventListener('mouseenter', () => {
+            if (window.innerWidth <= 1000) return;
+
+            const remark = abbr.querySelector('span.remark');
+            if (!remark) return;
+
+            // 一旦下表示に戻してから位置を計測
+            remark.classList.remove('is-top');
+            const rect = remark.getBoundingClientRect();
+
+            // 画面の下端からはみ出す場合、上表示クラスを付与
+            if (rect.bottom > window.innerHeight) {
+                remark.classList.add('is-top');
+            }
+        });
+    });
+});
+</script>
 </html>

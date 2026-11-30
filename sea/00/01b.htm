@@ -696,4 +696,26 @@ BloodMoon : シーン表(10) → 喧しい飲食店。騒ぐ人々に紛れつ�
 <span class="mikuni"><b>支倉 美邦</b>：ひゅーひゅー！　先輩かっこいいー！</span><br>
 <span class="gm"><b>GM</b>：というわけで、シーン終了です。</span><br>
 </body>
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+    // 画面幅が1001px以上のときだけ動作させる場合
+    document.querySelectorAll('abbr').forEach(abbr => {
+        abbr.addEventListener('mouseenter', () => {
+            if (window.innerWidth <= 1000) return;
+
+            const remark = abbr.querySelector('span.remark');
+            if (!remark) return;
+
+            // 一旦下表示に戻してから位置を計測
+            remark.classList.remove('is-top');
+            const rect = remark.getBoundingClientRect();
+
+            // 画面の下端からはみ出す場合、上表示クラスを付与
+            if (rect.bottom > window.innerHeight) {
+                remark.classList.add('is-top');
+            }
+        });
+    });
+});
+</script>
 </html>

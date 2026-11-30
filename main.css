@@ -396,7 +396,11 @@ h3:first-letter
 	    line-height: 1.2em;
 	    z-index: 2;
 	    }
+abbr:hover>span.remark.is-top {
+    top: auto;
+    bottom: 1.2em; /* •¶š‚Ìã‘¤‚É”z’u */
 }
+	}
 @media screen and (max-width:1000px) { 
 	span.remark {
 	    font-size: 60%;
