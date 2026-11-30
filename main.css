@@ -1,0 +1,416 @@
+
+a:link {color: #4C54A7;text-decoration: underline;}
+a:visited {color: #604A7B;text-decoration: underline;}
+a:hover {color: #957E06;text-decoration: underline;}
+a:hover { top:1px; position:relative; }
+t1 { 
+border-collapse: collapse; 
+} 
+
+.mask {
+}
+BODY{
+font-family: 'メイリオ', 'M PLUS Rounded 1c', sans-serif;
+/*font-size: 100%;*/
+font-size: 16px;
+color: #202431; 
+background-color: #343434;
+
+
+text-shadow: 1px 1px 1px rgba( 0, 0, 0, 0.2 );
+background-repeat: no-repeat;
+background-attachment: fixed;
+}
+
+.mask {
+}
+h1 {
+	font-family: 'Sawarabi Mincho', sans-serif;
+	text-align:center;
+	color: #354A7B;
+	padding: 0.5em;
+	border-top: solid 3px #354A7B;/*上線*/
+	border-bottom: solid 3px #354A7B;/*下線*/
+}
+
+h1:first-letter
+{
+         font-weight: bold;
+         font-size: 150%;
+}
+
+h2 {
+    border: solid;
+    border-width: 0px 0px 1px 10px;
+	font-family: 'Sawarabi Mincho', sans-serif;
+	color: #354A7B;
+    padding: 5px;
+}
+
+h2:first-letter
+{
+         font-weight: bold;
+         font-size: 150%;
+}
+
+
+h3 {
+	font-family: 'Sawarabi Gothic', sans-serif;
+	color: #5971B8;
+	text-align:center;
+	margin: 0.5em auto 1em;
+  position: relative;
+  display: inline-block;
+  padding: 0 55px;
+}
+
+h3:before, h3:after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  display: inline-block;
+  width: 45px;
+  height: 1px;
+  background-color: #5971B8;
+}
+
+h3:before {
+  left:0;
+}
+h3:after {
+  right: 0;
+}
+
+h3:first-letter
+{
+         font-weight: bold;
+         font-size: 150%;
+}
+/*承前ポエム*/
+.prose {
+	font-size: 150%;
+	font-weight: bold;
+	padding: 2.5em;
+	font-family: 'Noto Serif JP', serif;
+	text-align:center;
+	color: #425594;	/* フッターのフォントの色を指定する */
+	line-height: 170%;
+}
+.prose2 {
+	font-size: 80%;
+	padding: 1.0em;
+	font-family: 'Noto Serif JP', serif;
+	text-align:center;
+	color: #425594;	/* フッターのフォントの色を指定する */
+	line-height: 150%;
+}
+.replay{
+	margin : 50px 0px auto;
+	font-weight: bold;
+	text-align: center;
+	font-family: 'Shadows Into Light', cursive;
+	text-shadow:1px 1px 0 #FFF, -1px -1px 0 #FFF,
+	              -1px 1px 0 #FFF, 1px -1px 0 #FFF,
+	              0px 1px 0 #FFF,  0-1px 0 #FFF,
+	              -1px 0 0 #FFF, 1px 0 0 #FFF;
+}
+
+.credit{
+	font-weight: bold;
+	text-align: center;
+	font-size: 125%;
+	margin:5px auto 100px;
+	color: #F8F9FF;
+	font-family: 'Sawarabi Mincho', sans-serif;
+	text-shadow:1px 1px 0 #000, -1px -1px 0 #000,
+	              -1px 1px 0 #000, 1px -1px 0 #000,
+	              0px 1px 0 #000,  0-1px 0 #000,
+	              -1px 0 0 #000, 1px 0 0 #000;
+}
+
+.post{
+	font-size: 80%;
+	color:#C9D2C9;
+	margin:10px;
+}
+/*インデックスに戻るボタン*/
+.toindex {
+
+}
+
+
+/*トップの縁取り*/
+.top{
+  text-shadow:1px 1px 0 #FFF, -1px -1px 0 #FFF,
+              -1px 1px 0 #FFF, 1px -1px 0 #FFF,
+              0px 1px 0 #FFF,  0-1px 0 #FFF,
+              -1px 0 0 #FFF, 1px 0 0 #FFF;
+}
+
+/*ロゴ*/
+.logo{
+	margin: 2.5em auto;
+	display: block;
+	width: 534px;
+	height: 114px;
+	background-image: url('logo.png');
+	background-repeat: no-repeat;
+	text-indent: -4096px;
+}
+/*星海選択*/
+.enter {
+	font-family: 'Sawarabi Mincho', sans-serif;
+	font-weight: bold;
+	font-size: 250%;
+	text-align:center;
+}
+/**/
+.proficon {
+	padding: 10px 30px;
+	vertical-align: middle;
+}
+.profsent{
+	padding: 10px 30px;
+	vertical-align: top;
+	border-left: dashed 1px #4A5889;
+	border-bottom: solid 1px #4A5889;
+}
+.profname {
+	font-size: 125%;
+	font-family: 'Sawarabi Mincho', sans-serif;
+}
+
+.profname:first-letter
+{
+         font-weight: bold;
+         font-size: 150%;
+}
+
+.profspec {
+	color:#4A5889;
+	font-size: 80%;
+}
+.immoral{
+	margin:10px 5px 10px 30px;
+	color:#946969;
+	font-size: 75%;
+}
+.discript{
+	margin:10px 30px;
+    border: solid;
+    border-width: 0px 0px 0px 6px;
+	font-weight: bold;
+    padding: 10px;
+    color: #48505C;
+    border-color: #5E7B8D;
+}
+/*フッターー*/
+.Footer {
+	position: fixed;	/* フッターを固定する */
+	bottom: 0;	/* 上部から配置の基準位置を決める */ 
+	left: 0;	/* 左から配置の基準位置を決める */ 
+	width: 300px;	/* フッターの横幅を指定する */
+	height: 35px;	/* フッターの高さを指定する */
+	padding:20px;	/* フッター内側の余白を指定する(上下左右) */  
+	background: linear-gradient(to right, rgba(0,0,0,0.75), transparent);/* フッターの背景色を指定する */
+	color: #CCCCD1;	/* フッターのフォントの色を指定する */
+}	
+
+/*本文*/
+.sent {
+	padding: 0.5em 1.5em;
+	-webkit-font-smoothing: antialiased;
+}
+
+.illust{
+  	margin: 1.0em;
+}
+.cutin{object-position: 50% 25%; }
+.cutin_10 {object-position: 50% 10%; }
+.cutin_ballet {object-position: 50% 15%; }
+.cutin_hosimi {object-position: 50% 15%; }
+.cutin_tigasa {object-position: 50% 60%; }
+.cutin_letter{
+	font-family: 'Noto Serif JP', serif;
+  	color: rgba(255, 255, 255, 0.6);
+	object-fit: cover;
+  	margin: 1.0em;
+	position: relative;
+
+}
+.cutin_letter p {
+  position: absolute;/*絶対配置*/
+  top: 0;
+  left: 0;
+  top: 50%;
+  left: 50%;
+  -ms-transform: translate(-50%,-50%);
+  -webkit-transform: translate(-50%,-50%);
+  transform: translate(-50%,-50%);
+  margin:0;
+  padding:0;
+  }
+
+.cutin_letter.epi{
+	
+  	margin: 0em;
+}
+.cutin_letter.epi p {
+  left: calc(24px);;
+  top: calc(80% - 24px);
+  -ms-transform: translate(0,0);
+  -webkit-transform: translate(0,0);
+  text-align: right;
+  }
+  
+.cutin_letter img {
+	width: 600px;
+	height: 150px;
+	object-fit: cover;
+  	margin: 1.0em;
+  	/*-webkit-filter: opacity(50%);
+  	filter: opacity(50%);*/
+  	-webkit-filter: brightness(50%);
+  	filter:brightness(50%); 
+  }
+.cutin_letter.epi img {
+	width: 120px;
+	height: 300px;
+  }
+  
+  
+.parent {
+	font-weight: normal;
+	padding: 1.5em;
+  	width: 900px;
+  	margin: 1.0em auto;
+  	background-color: rgba( 255, 255, 255, 0.75 );  
+	box-shadow: 4px 4px 4px;
+	border-radius: 20px;
+}
+  	
+.zatudan {
+	/*border: dotted 1px #7E6959 ;*/
+	border: solid 1px #7E6959 ;
+	box-shadow: 4px 4px 4px rgba(0,0,0,0.2);
+	font-size: 80%;
+	padding: 0.5em;
+  	background-color: rgba( 247, 235, 192, 0.25 );  
+  	width: 700px;
+  	margin: 1.0em auto;
+	border-radius: 8px;
+}
+
+.hantei {
+	border: solid 1px #7E6959 ;
+	box-shadow: 4px 4px 4px rgba(0,0,0,0.2);
+	font-size: 80%;
+	padding: 0.5em;
+  	background-color: rgba( 212, 174, 174, 0.25 );  
+  	width: 700px;
+  	margin: 1.0em auto;
+	border-radius: 8px;
+}
+.kugiri {
+	padding: 1.0em;
+	color: #435954;
+	font-weight: bold;
+	font-size: 120%;
+	text-align:center;
+}
+
+/*各PC文字色*/
+.gm 	{color:#101210;}
+.sabato {color:#D2143F;}
+.kengaku{color:#696969;}
+.ougi1	{color:#5E8BCA;}
+.ougi2	{color:#83A1F8;}
+/*海*/
+.yasiro {color:#330066;}
+.mikuni {color:#A74451;}
+.wani 	{color:#336666;}
+.tigasa {color:#6B281A;}
+/*星*/
+.shin 	{color:#330099;}
+.komugi {color:#35663A;}
+.fiona 	{color:#990033;}
+.michel {color:#35477B;}
+
+ /* フォントサイズなどを任意で指定する */
+.rainbow {
+  /* フォントサイズなどを任意で指定する */
+  /*font: bold 10em / 1 Verdana, Helvetica, Arial, sans-serif;*/
+  text-transform: uppercase;
+  
+  /* 背景グラデーションを指定・幅を 200% にしておく */
+  background: linear-gradient(to right, #f00 0%, #f80 14.28%, #dd0 28.56%, #0d0 42.85%, #0dd 57.14%, #00f 71.42%, #e0e 85.71%, #f00 100%) 0% center / 200% auto;
+  
+  /* 背景画像を文字でマスクする */
+          background-clip: text;
+  -webkit-background-clip: text;
+  
+  /* 文字色を透明にできればよく color: transparent でも color: rgba(0, 0, 0, 0) でも可 */
+          text-fill-color: transparent;
+  -webkit-text-fill-color: transparent;
+  
+  /* アニメーション指定 */
+  animation: rainbow 4s linear infinite;
+}
+
+/* 背景の横位置をズラす */
+@keyframes rainbow {
+  to { background-position-x: 200%; }
+}
+
+/*ポップアップ*/
+@media screen and (min-width:1001px) {
+	abbr {
+		text-decoration: underline;
+		font-weight: bold;
+	    position: relative;
+	    top: 0;
+	    left: 0;
+	    }
+	
+	span.delimiter,
+	span.remark {
+	    display: none;
+	    }
+	
+	abbr:hover>span.remark {
+	    display: block;
+	    position: absolute;
+	    top: 1.0em;
+	    left: 1.0em;
+	    width: 16em;
+	    margin: 0.5em;
+	    padding: 0.5em;
+	    border: #3C3C64 solid 1px;
+		border-radius: 8px;
+	    color: #000;
+	    /*background: #DEDEFF;*/
+	    background: rgba(210, 210, 255, 0.8);
+	    /*font-size: 80%;*/
+	    font-size: 12px;
+	    font-style: normal;
+	    line-height: 1.2em;
+	    z-index: 2;
+	    }
+}
+@media screen and (max-width:1000px) { 
+	span.remark {
+	    font-size: 60%;
+		color: rgba(24, 24, 24, 1);
+	    border: rgba(24, 24, 24, 0.5) solid 1px;
+		border-radius: 4px;
+		margin :8px;
+		padding :1px;
+	    }
+	/*span.remark:before {
+		content: '(';
+	    }
+	span.remark:after {
+		content: ')';
+	    }
+    }*/
+}
